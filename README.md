@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/yejinc00/PREMIR/blob/master/assets/PREMIR_logo.png" alt="PREMIR-Logo" style="width: 30%; display: block; margin: auto;">
+  <img src="https://github.com/yejinc00/PREMIR/blob/main/assets/PREMIR_logo.png" alt="PREMIR-Logo" style="width: 30%; display: block; margin: auto;">
 </p>
 
 <h1 align="center">🔎 PREMIR 🔍</h1>
