@@ -1,0 +1,45 @@
+pymupdf
+mineru[core]
+
+# Core dependencies
+pandas
+numpy
+openai
+python-dotenv
+requests
+tqdm
+argparse
+
+# FAISS for similarity search
+faiss-cpu
+# If you have CUDA support, use faiss-gpu instead:
+# faiss-gpu
+
+# PyTorch for deep learning models
+torch
+torchvision
+
+# VLLM for large language models
+# vllm
+
+# Transformers for model loading
+transformers
+
+# Sentence transformers for embeddings
+sentence-transformers
+
+# Pillow for image processing
+Pillow
+
+# Tyro for CLI argument parsing
+tyro
+
+# Additional utilities (Python built-in libraries - no need to install)
+# concurrent-futures  # Built-in since Python 3.2
+# functools          # Built-in
+# time               # Built-in
+# json               # Built-in
+# os                 # Built-in
+# ast                # Built-in
+# collections        # Built-in
+# traceback          # Built-in
