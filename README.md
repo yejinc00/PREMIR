@@ -4,6 +4,9 @@
 
 <h1 align="center">🔎 PREMIR 🔍</h1>
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2508.17079"><img src="https://img.shields.io/badge/arXiv-2508.17079-b31b1b.svg" alt="arXiv"></a>
+</p>
 
 <p align="center">
   ⚡ A repository for GPU-free Multimodal Document Retrieval (no local GPU required) 🚀 ⚡ <br>
